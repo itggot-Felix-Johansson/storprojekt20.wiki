@@ -1,0 +1,1 @@
+Jag har fixa allt med github, bestämt vad jag ska göra för projekt och börjat litet på hur jag har gjort.
